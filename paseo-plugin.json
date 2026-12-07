@@ -1,0 +1,9 @@
+{
+  "id": "ask-secret",
+  "name": "Ask Secret",
+  "description": "Ask users for secrets in a masked chat footer card and write them straight to workspace files without exposing secret values to agents.",
+  "media": [],
+  "requirements": {
+    "paseo": ">=0.19.3"
+  }
+}
